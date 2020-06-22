@@ -47,3 +47,8 @@ Reboot to apply changes
 sudo reboot
 ```
 
+### Enable LIRC service
+```sh
+sudo systemctl enable lircd.service && sudo systemctl start lircd.service
+sudo systemctl status lircd.service
+```
